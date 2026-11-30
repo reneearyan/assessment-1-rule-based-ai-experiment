@@ -1,0 +1,552 @@
+food,Caloric Value,Calcium,Phosphorus,Zinc,Vitamin B2,Iron,Potassium,Vitamin C,Nutrition Density,Actual Class,Algorithm 1 Prediction,Algorithm 2 Prediction,Baseline Prediction
+cream cheese,51,0.008,0.091,0.039,0.097,0.082,15.5,0.004,7.07,Lower Density,Lower Density,Lower Density,Lower Density
+neufchatel cheese,215,99.5,117.3,0.7,0.1,0.1,129.2,0.0,130.1,Lower Density,Lower Density,Lower Density,Lower Density
+requeijao cremoso light catupiry,49,0.0,0.0,0.0,0.0,0.0,0.0,0.0,5.4,Lower Density,Lower Density,Lower Density,Lower Density
+ricotta cheese,30,0.097,0.024,0.035,0.027,0.097,30.8,0.006,5.196,Lower Density,Lower Density,Lower Density,Lower Density
+cream cheese low fat,30,22.2,22.8,0.053,0.026,0.008,37.1,0.0,27.007,Lower Density,Lower Density,Lower Density,Lower Density
+cream cheese fat free,19,63.2,94.1,0.3,0.021,0.053,50.0,0.0,67.679,Lower Density,Lower Density,Lower Density,Lower Density
+gruyere cheese,116,283.1,169.4,1.1,0.004,0.094,22.7,0.0,300.694,Higher Density,Higher Density,Lower Density,Lower Density
+cheddar cheese,113,198.8,127.4,1.0,0.1,0.077,21.3,0.0,215.53,Higher Density,Lower Density,Lower Density,Lower Density
+parmesan cheese,71,213.1,124.9,0.5,0.057,0.1,16.6,0.0,224.777,Higher Density,Lower Density,Lower Density,Lower Density
+romano cheese,19,53.2,38.0,0.1,0.059,0.03,4.3,0.0,56.38,Lower Density,Lower Density,Lower Density,Lower Density
+parmesan cheese grated,21,0.012,0.026,0.038,0.081,0.094,31.4,0.007,3.745,Lower Density,Lower Density,Lower Density,Lower Density
+port salut cheese,465,858.0,475.2,3.4,0.3,0.6,179.5,0.0,928.4,Higher Density,Higher Density,Higher Density,Lower Density
+swiss cheese,98,222.5,143.5,1.1,0.018,0.024,18.0,0.0,237.396,Higher Density,Lower Density,Lower Density,Lower Density
+goat cheese hard,128,253.3,206.3,0.4,0.3,0.5,13.6,0.0,273.2,Higher Density,Higher Density,Higher Density,Lower Density
+gouda cheese,100,196.0,152.9,1.1,0.009,0.06,33.9,0.0,211.424,Higher Density,Lower Density,Lower Density,Lower Density
+pepper jack cheese lucerne,75,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13.5,Lower Density,Lower Density,Lower Density,Lower Density
+caraway cheese,106,190.5,138.7,0.8,0.1,0.2,26.3,0.0,207.072,Higher Density,Lower Density,Lower Density,Lower Density
+gjetost cheese,1058,908.0,1007.9,2.6,3.1,1.2,3198.4,0.0,1095.7,Higher Density,Higher Density,Higher Density,Lower Density
+tilsit cheese,136,280.0,200.0,1.4,0.1,0.01,26.0,0.0,301.069,Higher Density,Higher Density,Lower Density,Lower Density
+goat cheese,103,84.3,106.1,0.2,0.2,0.5,44.7,0.0,99.494,Lower Density,Lower Density,Lower Density,Lower Density
+brick cheese,111,202.2,135.3,0.8,0.1,0.1,40.8,0.0,219.002,Higher Density,Lower Density,Lower Density,Lower Density
+asadero cheese,402,746.9,500.6,3.4,0.3,0.6,97.2,0.0,808.175,Higher Density,Higher Density,Higher Density,Lower Density
+camembert cheese,90,116.4,104.1,0.7,0.1,0.063,56.1,0.0,129.826,Lower Density,Lower Density,Lower Density,Lower Density
+provolone cheese reduced fat,310,854.3,560.5,3.6,0.4,0.6,155.9,0.0,906.9,Higher Density,Higher Density,Higher Density,Lower Density
+roquefort cheese,314,562.7,333.2,1.8,0.5,0.5,77.4,0.0,609.4,Higher Density,Higher Density,Higher Density,Lower Density
+queso blanco cheese,366,814.2,551.1,3.6,0.3,0.2,148.7,0.0,870.3,Higher Density,Higher Density,Higher Density,Lower Density
+queso seco cheese,315,641.2,460.8,3.2,0.2,0.2,112.5,0.0,691.0,Higher Density,Higher Density,Higher Density,Lower Density
+goat cheese soft,75,39.6,72.4,0.3,0.1,0.5,7.4,0.0,51.311,Lower Density,Lower Density,Lower Density,Lower Density
+mozzarella cheese,90,151.5,106.2,0.9,0.071,0.1,22.8,0.0,165.648,Higher Density,Lower Density,Lower Density,Lower Density
+chihuahua cheese,494,859.3,583.4,4.6,0.3,0.6,68.6,0.0,934.983,Higher Density,Higher Density,Higher Density,Lower Density
+limburger cheese,98,149.1,117.9,0.6,0.2,0.011,38.4,0.0,163.575,Higher Density,Lower Density,Lower Density,Lower Density
+muenster cheese,486,946.4,617.8,3.7,0.4,0.5,176.9,0.0,1019.4,Higher Density,Higher Density,Higher Density,Lower Density
+queso fresco cheese,365,690.5,469.7,3.1,0.2,0.2,157.4,0.0,745.8,Higher Density,Higher Density,Higher Density,Lower Density
+brie cheese,100,55.2,56.4,0.7,0.2,0.2,45.6,0.0,70.096,Lower Density,Lower Density,Lower Density,Lower Density
+pimento cheese,525,859.6,1041.6,4.2,0.5,0.6,226.8,3.2,940.9,Higher Density,Higher Density,Higher Density,Lower Density
+mexican cheese,316,1283.5,653.0,4.8,0.3,0.1,104.2,0.0,1337.0,Higher Density,Higher Density,Higher Density,Lower Density
+feta cheese,80,147.9,101.1,0.9,0.3,0.2,18.6,0.0,160.058,Higher Density,Lower Density,Lower Density,Lower Density
+mozzarella cheese fat free,159,1085.9,741.3,4.4,0.3,0.4,119.8,0.0,1128.2,Higher Density,Higher Density,Higher Density,Lower Density
+provolone cheese,463,997.9,654.7,4.3,0.4,0.7,182.2,0.0,1070.6,Higher Density,Higher Density,Higher Density,Lower Density
+anejo cheese,492,897.6,586.1,3.9,0.3,0.6,114.8,0.0,972.205,Higher Density,Higher Density,Higher Density,Lower Density
+honey,64,1.3,0.8,0.008,0.003,0.017,10.9,0.1,18.892,Lower Density,Lower Density,Lower Density,Lower Density
+apple butter,35,2.8,1.6,0.095,0.053,0.025,18.2,0.1,11.836,Lower Density,Lower Density,Lower Density,Lower Density
+fruit jam,56,4.0,3.8,0.03,0.024,0.07,15.4,1.8,19.919,Lower Density,Lower Density,Lower Density,Lower Density
+chocolate hazelnut spread,100,20.0,28.1,0.2,0.036,0.8,75.3,0.0,39.8,Lower Density,Lower Density,Lower Density,Lower Density
+peanut butter,88,0.0,0.2,0.044,0.0,0.079,50.3,0.078,15.268,Lower Density,Lower Density,Lower Density,Lower Density
+peanut spread,101,11.2,54.3,0.5,0.025,0.4,126.8,0.0,27.3,Lower Density,Lower Density,Lower Density,Lower Density
+chicken spread,88,9.0,49.8,0.6,0.003,0.5,59.4,0.0,31.972,Lower Density,Lower Density,Lower Density,Lower Density
+cheese spread,708,170.4,218.4,1.2,0.5,2.7,268.8,0.0,267.8,Higher Density,Higher Density,Higher Density,Lower Density
+tahini,86,63.0,112.8,0.7,0.086,0.4,62.1,0.0,78.6,Lower Density,Lower Density,Lower Density,Lower Density
+orange marmalade,49,7.6,0.8,0.046,0.075,0.053,7.4,1.0,22.119,Lower Density,Lower Density,Lower Density,Lower Density
+american cheese spread,46,89.9,140.0,0.4,0.076,0.079,38.7,0.0,97.357,Lower Density,Lower Density,Lower Density,Lower Density
+apricot jam,48,4.0,0.6,0.062,0.053,0.066,15.4,1.8,18.91,Lower Density,Lower Density,Lower Density,Lower Density
+chunky peanut butter,94,7.2,51.0,0.4,0.013,0.3,119.2,0.0,24.1,Lower Density,Lower Density,Lower Density,Lower Density
+ham and cheese spread,37,32.6,74.3,0.3,0.066,0.1,24.3,0.0,38.238,Lower Density,Lower Density,Lower Density,Lower Density
+chicken and rice casserole homade,27,0.0,0.0,0.0,0.0,0.0,0.0,0.0,5.7,Lower Density,Lower Density,Lower Density,Lower Density
+picnic loaf,65,13.2,35.0,0.6,0.01,0.3,74.8,0.0,23.7,Lower Density,Lower Density,Lower Density,Lower Density
+corn tamale,309,39.8,154.4,1.0,0.023,0.9,308.8,0.0,108.1,Lower Density,Lower Density,Lower Density,Lower Density
+baked potato with cheese sauce bacon,451,308.0,346.8,2.2,0.2,3.1,1178.1,28.7,428.7,Higher Density,Higher Density,Higher Density,Lower Density
+chinese egg roll,223,35.6,75.7,0.6,0.001,1.3,146.9,0.0,81.5,Lower Density,Lower Density,Lower Density,Lower Density
+butter croissant,231,21.1,59.9,0.4,0.1,1.2,67.3,0.1,66.8,Lower Density,Lower Density,Lower Density,Lower Density
+enchilada with cheese beef,323,228.5,167.0,2.7,0.4,3.1,574.1,1.3,292.933,Higher Density,Lower Density,Higher Density,Lower Density
+corned beef hash with potatoes,387,44.8,132.2,3.3,0.1,2.4,405.9,2.1,118.6,Lower Density,Higher Density,Higher Density,Lower Density
+biscuit with egg cheese bacon,436,149.4,526.4,1.6,0.4,2.3,190.0,0.0,230.2,Higher Density,Higher Density,Higher Density,Lower Density
+bagel with ham egg cheese,483,185.3,397.3,2.4,0.6,4.1,261.7,0.0,287.6,Higher Density,Higher Density,Higher Density,Lower Density
+quesadilla with chicken,529,484.2,563.4,2.6,0.3,3.2,329.4,0.2,588.7,Higher Density,Higher Density,Higher Density,Lower Density
+corn rice,110,2.9,22.3,2.2,1.1,9.9,30.5,11.2,51.9,Lower Density,Higher Density,Higher Density,Lower Density
+kung pao chicken,779,120.8,567.8,4.5,0.3,4.6,1316.7,42.9,320.1,Higher Density,Higher Density,Higher Density,Lower Density
+beef empanada,298,17.8,91.7,1.7,0.2,2.4,169.1,0.0,76.2,Lower Density,Lower Density,Lower Density,Lower Density
+frijoles with cheese,225,188.7,175.4,1.7,0.3,2.2,604.5,1.5,240.305,Higher Density,Lower Density,Higher Density,Lower Density
+burrito with beef,285,0.042,0.5,0.002,0.023,0.2,150.9,0.1,65.89,Lower Density,Lower Density,Lower Density,Lower Density
+crispy chicken sandwich,350,46.6,229.3,0.7,0.0,1.9,233.1,0.0,114.1,Lower Density,Higher Density,Lower Density,Lower Density
+enchilada with cheese,374,0.0,0.2,0.03,0.036,0.2,367.2,0.2,65.6,Lower Density,Lower Density,Lower Density,Lower Density
+pork egg roll,189,28.9,77.4,0.8,0.023,1.3,180.2,24.9,96.5,Lower Density,Lower Density,Lower Density,Lower Density
+corn on the cob with butter,155,4.4,108.0,0.9,0.1,0.9,359.2,6.9,52.078,Lower Density,Lower Density,Lower Density,Lower Density
+pancakes with butter syrup,260,63.8,237.8,0.5,0.3,1.3,125.3,1.7,123.319,Lower Density,Higher Density,Lower Density,Lower Density
+burrito with beans,224,56.4,48.8,0.8,0.3,2.3,326.6,1.0,109.1,Lower Density,Lower Density,Higher Density,Lower Density
+scrambled eggs,100,26.8,113.7,0.8,0.2,1.2,69.1,1.6,44.726,Lower Density,Lower Density,Lower Density,Lower Density
+baked potato with sour cream,393,105.7,184.2,0.9,0.2,3.1,1383.2,33.8,221.8,Higher Density,Lower Density,Higher Density,Lower Density
+turkey and gravy,161,33.6,194.4,1.7,0.3,2.2,146.4,0.0,67.374,Lower Density,Lower Density,Higher Density,Lower Density
+chicken egg roll,158,37.6,94.4,0.4,0.1,1.4,224.8,9.0,84.75,Lower Density,Lower Density,Lower Density,Lower Density
+vegetable egg roll,153,35.9,64.7,0.4,0.1,1.5,195.0,10.7,84.1,Lower Density,Lower Density,Lower Density,Lower Density
+ham cheese roll,67,16.2,70.8,0.6,0.033,0.3,82.3,0.0,26.6,Lower Density,Lower Density,Lower Density,Lower Density
+biscuit with ham,386,160.5,553.7,1.6,0.3,2.7,196.6,0.1,239.732,Higher Density,Higher Density,Higher Density,Lower Density
+lemon chicken,1440,248.4,821.7,3.2,0.4,8.4,987.4,15.9,545.212,Higher Density,Higher Density,Higher Density,Lower Density
+hummus,435,120.5,270.6,2.7,0.1,3.8,425.6,19.4,236.1,Higher Density,Higher Density,Higher Density,Lower Density
+croissant with egg cheese,368,243.8,348.0,1.8,0.4,2.2,174.0,0.1,307.9,Higher Density,Higher Density,Higher Density,Lower Density
+enchirito with cheese beef beans,344,218.1,223.9,2.8,0.7,2.4,559.7,4.6,292.984,Higher Density,Higher Density,Higher Density,Lower Density
+sweet sour pork,38,6.4,18.6,0.1,0.053,0.4,21.3,0.3,13.977,Lower Density,Lower Density,Lower Density,Lower Density
+crab cake,160,202.2,226.8,2.1,0.016,1.1,162.0,0.2,230.596,Higher Density,Higher Density,Higher Density,Lower Density
+egg dinner roll,107,20.7,35.4,0.4,0.2,1.2,36.4,0.0,46.913,Lower Density,Lower Density,Lower Density,Lower Density
+english muffin with egg cheese sausage,472,277.2,297.0,1.7,0.4,4.3,242.6,0.0,362.7,Higher Density,Higher Density,Higher Density,Lower Density
+buttermilk pancakes,86,59.7,52.8,0.2,0.1,0.6,55.1,0.2,77.568,Lower Density,Lower Density,Lower Density,Lower Density
+omelet,94,0.05,0.031,0.03,0.055,0.07,101.9,0.003,14.377,Lower Density,Lower Density,Lower Density,Lower Density
+taco with chicken cheese lettuce,185,119.6,239.1,0.7,0.1,1.6,212.7,0.2,161.153,Higher Density,Higher Density,Lower Density,Lower Density
+spinach souffle,230,224.4,189.0,1.2,0.4,1.6,314.2,9.9,273.4,Higher Density,Lower Density,Higher Density,Lower Density
+english muffin with cheese sausage,365,226.8,181.4,1.3,0.2,3.4,193.3,0.0,294.696,Higher Density,Lower Density,Higher Density,Lower Density
+potato gratin,328,291.6,276.9,1.7,0.3,1.6,970.2,24.3,380.7,Higher Density,Higher Density,Higher Density,Lower Density
+biscuit with egg,436,149.4,526.4,1.6,0.4,2.3,190.0,0.1,230.3,Higher Density,Higher Density,Higher Density,Lower Density
+french fries deep fried,222,0.075,0.2,0.019,0.0,0.038,88.8,0.3,45.364,Lower Density,Lower Density,Lower Density,Lower Density
+sweet sour chicken,46,8.2,24.7,0.057,0.015,0.4,28.9,0.4,17.773,Lower Density,Lower Density,Lower Density,Lower Density
+burrito with beans beef,460,216.9,392.8,4.8,0.3,4.6,648.3,4.6,326.183,Higher Density,Higher Density,Higher Density,Lower Density
+nachos with cinnamon sugar,592,85.0,32.7,0.6,0.4,2.9,78.5,8.0,202.5,Higher Density,Lower Density,Higher Density,Lower Density
+arroz con grandules,209,9.2,62.1,0.9,0.076,0.3,96.6,0.0,56.2,Lower Density,Lower Density,Lower Density,Lower Density
+chili con carne,271,0.063,0.4,0.039,0.091,0.6,220.1,0.3,66.245,Lower Density,Lower Density,Lower Density,Lower Density
+arroz con abichuelas,223,23.6,117.8,1.1,0.072,1.9,304.6,0.0,78.5,Lower Density,Lower Density,Lower Density,Lower Density
+biscuit with sausage,412,52.2,378.5,0.8,0.2,2.1,169.8,0.0,125.8,Lower Density,Higher Density,Lower Density,Lower Density
+vegetarian stew,304,76.6,543.4,2.7,1.5,3.2,296.4,0.0,149.2,Higher Density,Higher Density,Higher Density,Lower Density
+chicken sandwich with cheese,632,257.6,405.8,2.9,0.5,3.6,332.9,3.0,374.2,Higher Density,Higher Density,Higher Density,Lower Density
+biscuit with egg steak,410,137.6,225.0,2.8,0.5,5.3,306.4,0.1,210.8,Higher Density,Higher Density,Higher Density,Lower Density
+taco salad,212,145.5,108.0,2.0,0.3,1.7,315.0,2.7,189.0,Higher Density,Lower Density,Higher Density,Lower Density
+succotash,213,32.6,224.6,1.2,0.2,2.9,787.2,15.7,109.2,Lower Density,Higher Density,Higher Density,Lower Density
+nachos with cheese jalapeno peppers,608,620.2,393.7,2.9,0.5,2.4,293.8,1.0,735.0,Higher Density,Higher Density,Higher Density,Lower Density
+biscuit with egg ham,442,220.8,316.8,2.2,0.6,4.6,318.7,0.0,305.1,Higher Density,Higher Density,Higher Density,Lower Density
+ladyfingers,103,13.3,49.0,0.3,0.1,1.0,32.0,1.0,38.1,Lower Density,Lower Density,Lower Density,Lower Density
+mozzarella steak fried,102,107.9,99.8,0.6,0.088,0.2,35.7,0.0,126.963,Lower Density,Lower Density,Lower Density,Lower Density
+tamale navajo,285,53.9,184.1,2.8,0.1,2.3,243.7,3.2,122.0,Lower Density,Lower Density,Lower Density,Lower Density
+blueberry pancakes,84,78.3,57.4,0.2,0.1,0.7,52.4,0.8,96.631,Lower Density,Lower Density,Lower Density,Lower Density
+chimichanga with beef cheese,443,237.9,186.7,3.4,0.9,3.8,203.1,2.7,327.3,Higher Density,Higher Density,Higher Density,Lower Density
+egg cheese sandwich,340,224.8,302.2,1.6,0.6,3.0,188.3,1.5,290.4,Higher Density,Higher Density,Higher Density,Lower Density
+biscuit with egg bacon,458,189.0,238.5,1.6,0.2,3.7,250.5,2.7,272.958,Higher Density,Higher Density,Higher Density,Lower Density
+pupusas con queso,300,380.3,317.1,2.2,0.1,0.7,140.4,0.0,439.9,Higher Density,Higher Density,Higher Density,Lower Density
+apple croissant,145,17.1,33.1,0.6,0.022,0.6,51.3,0.3,49.733,Lower Density,Lower Density,Lower Density,Lower Density
+refried red beans,336,76.9,212.0,1.6,0.092,4.5,722.3,0.0,156.2,Higher Density,Higher Density,Higher Density,Lower Density
+tostada with guacamole,180,211.4,116.1,2.0,0.3,0.8,324.9,1.8,247.853,Higher Density,Lower Density,Higher Density,Lower Density
+chicken sandwich,468,0.012,0.5,0.064,0.053,0.2,346.0,0.7,94.051,Lower Density,Lower Density,Lower Density,Lower Density
+fried rice,228,19.6,77.0,1.1,0.088,1.0,123.2,0.0,75.203,Lower Density,Lower Density,Lower Density,Lower Density
+pupusas del cerdo,283,59.8,197.6,2.0,0.1,1.2,311.1,0.0,119.087,Lower Density,Lower Density,Higher Density,Lower Density
+turkey pot pie,699,0.0,0.0,0.0,0.0,4.0,0.0,0.0,139.4,Lower Density,Lower Density,Lower Density,Lower Density
+cheese croissant,331,42.4,104.0,0.8,0.3,1.7,105.6,0.2,108.3,Lower Density,Lower Density,Lower Density,Lower Density
+chimichanga with beef,425,62.6,123.5,5.0,0.6,4.5,586.4,4.7,153.9,Higher Density,Higher Density,Higher Density,Lower Density
+french toast with butter,178,36.5,72.9,0.3,0.2,0.9,88.4,0.004,70.093,Lower Density,Lower Density,Lower Density,Lower Density
+ham egg cheese sandwich,347,211.6,346.1,2.0,0.6,3.1,210.2,2.7,284.0,Higher Density,Higher Density,Higher Density,Lower Density
+english muffin with butter,189,102.7,85.1,0.4,0.3,1.6,69.3,0.8,146.209,Higher Density,Lower Density,Lower Density,Lower Density
+savoury noodle one pan dinner tandaco,172,0.0,0.0,0.0,0.0,0.0,0.0,0.0,6.7,Lower Density,Lower Density,Lower Density,Lower Density
+ham cheese sandwich,352,129.9,151.8,1.4,0.5,3.2,290.5,2.8,205.416,Higher Density,Higher Density,Higher Density,Lower Density
+sweet gefilte fish,35,9.7,30.7,0.3,0.024,1.0,38.2,0.3,18.677,Lower Density,Lower Density,Lower Density,Lower Density
+poached egg,72,28.0,98.5,0.6,0.2,0.9,69.0,0.0,40.398,Lower Density,Lower Density,Lower Density,Lower Density
+tostada with beef cheese,315,216.8,179.3,3.7,0.6,2.9,572.1,2.6,280.498,Higher Density,Higher Density,Higher Density,Lower Density
+tostada with beans cheese,223,210.2,116.6,1.9,0.3,1.9,403.2,1.3,259.467,Higher Density,Lower Density,Higher Density,Lower Density
+pork tamale,247,106.5,170.4,1.7,0.05,1.2,215.8,0.0,156.766,Higher Density,Lower Density,Lower Density,Lower Density
+nachos with cheese,274,0.05,0.2,0.068,0.006,0.029,158.4,0.2,51.581,Lower Density,Lower Density,Lower Density,Lower Density
+pulled pork in barbecue sauce,418,109.6,400.9,4.6,0.3,3.1,759.5,0.5,206.7,Higher Density,Higher Density,Higher Density,Lower Density
+baked potato with cheese sauce,474,310.8,319.7,1.9,0.2,3.0,1166.2,26.0,429.9,Higher Density,Higher Density,Higher Density,Lower Density
+baked beans,310,0.0,0.5,0.052,0.0,0.3,218.0,0.2,76.2,Lower Density,Lower Density,Lower Density,Lower Density
+arroz con frijoles,220,54.0,127.0,1.1,0.024,2.3,327.0,0.0,109.3,Lower Density,Lower Density,Higher Density,Lower Density
+taco with beef cheese lettuce,156,61.4,122.8,1.2,0.098,0.8,144.2,0.3,93.825,Lower Density,Lower Density,Lower Density,Lower Density
+burrito with beans cheese beef,165,65.0,70.0,1.2,0.4,1.9,205.0,2.5,103.1,Lower Density,Lower Density,Lower Density,Lower Density
+egg mix,30,0.078,0.015,0.043,0.069,0.055,31.5,0.034,4.876,Lower Density,Lower Density,Lower Density,Lower Density
+falafel,57,0.0,0.1,0.018,0.0,0.002,32.6,0.01,10.763,Lower Density,Lower Density,Lower Density,Lower Density
+taco salad with chili con carne,193,163.6,102.7,2.2,0.3,1.8,261.0,2.3,205.9,Higher Density,Lower Density,Higher Density,Lower Density
+wonton wrappers,93,15.0,25.9,0.2,0.1,1.1,26.2,0.0,38.815,Lower Density,Lower Density,Lower Density,Lower Density
+hushpuppies,512,422.6,287.3,1.0,0.5,4.6,218.9,0.3,533.994,Higher Density,Higher Density,Higher Density,Lower Density
+chicken pot pie,598,63.4,226.5,1.3,0.03,1.8,317.1,3.0,177.7,Higher Density,Higher Density,Lower Density,Lower Density
+general tsos chicken,1578,64.2,679.5,7.0,0.6,6.2,1075.4,8.6,368.673,Higher Density,Higher Density,Higher Density,Lower Density
+burrito with beans cheese,379,229.4,301.6,1.6,0.2,4.4,482.9,0.7,324.946,Higher Density,Higher Density,Higher Density,Lower Density
+vegetarian fillets,247,80.8,382.5,1.2,0.8,1.7,510.0,0.0,130.3,Lower Density,Higher Density,Higher Density,Lower Density
+biscuit with egg sausage,505,82.6,505.4,1.5,0.4,3.1,241.4,0.0,171.757,Higher Density,Higher Density,Higher Density,Lower Density
+chicken chow mein,513,126.8,326.2,1.9,0.1,4.0,749.0,12.1,256.797,Higher Density,Higher Density,Higher Density,Lower Density
+fruit burrito,231,15.5,14.8,0.4,0.2,1.1,104.3,0.7,64.3,Lower Density,Lower Density,Lower Density,Lower Density
+arroz con leche,369,227.7,210.0,1.3,0.2,0.6,359.3,0.0,310.0,Higher Density,Higher Density,Higher Density,Lower Density
+caramel custard flan,444,254.0,293.8,1.4,0.6,1.2,361.1,0.0,351.2,Higher Density,Higher Density,Higher Density,Lower Density
+gelatin dessert,167,8.1,59.4,0.014,0.015,0.094,2.7,0.0,49.792,Lower Density,Lower Density,Lower Density,Lower Density
+chocolate milk dessert,229,211.0,168.5,0.6,0.4,0.02,456.2,1.0,270.99,Higher Density,Lower Density,Higher Density,Lower Density
+chocolate mousse,338,144.0,175.5,1.0,0.3,0.8,214.5,0.2,200.4,Higher Density,Lower Density,Higher Density,Lower Density
+dulce de leche,60,47.7,36.7,0.2,0.094,0.001,66.5,0.5,61.415,Lower Density,Lower Density,Lower Density,Lower Density
+apple crisp,454,98.7,79.0,0.5,0.2,2.3,220.0,6.2,212.724,Higher Density,Lower Density,Lower Density,Lower Density
+spinach spaghetti cooked,182,42.0,151.2,1.5,0.1,1.5,81.2,0.0,87.4,Lower Density,Lower Density,Lower Density,Lower Density
+corn pasta cooked,176,1.4,106.4,0.9,0.032,0.4,43.4,0.0,52.3,Lower Density,Lower Density,Lower Density,Lower Density
+spaghetti with meat sauce,255,50.9,138.7,1.4,3.8,3.5,407.5,15.3,135.1,Lower Density,Higher Density,Higher Density,Lower Density
+pasta with meatballs in tomato sauce,273,30.6,117.3,1.5,0.3,3.3,359.6,7.7,100.474,Lower Density,Lower Density,Higher Density,Lower Density
+cheese tortellini,332,164.2,229.0,1.1,0.3,1.6,96.1,0.0,241.181,Higher Density,Higher Density,Higher Density,Lower Density
+pasta with sliced franks in tomato sauce,227,151.2,108.4,1.3,0.2,2.3,481.3,9.6,216.154,Higher Density,Lower Density,Higher Density,Lower Density
+lasagna,166,0.08,0.2,0.001,0.0,0.1,141.5,0.2,36.675,Lower Density,Lower Density,Lower Density,Lower Density
+macaroni cheese,310,0.0,0.4,0.0,0.02,0.1,442.3,0.056,68.319,Lower Density,Lower Density,Lower Density,Lower Density
+vegetable lasagna,316,340.5,317.8,2.0,0.4,1.2,385.9,2.5,410.066,Higher Density,Higher Density,Higher Density,Lower Density
+spinach egg noodles cooked,211,30.4,91.2,1.0,0.2,1.7,59.2,0.0,85.297,Lower Density,Lower Density,Lower Density,Lower Density
+cheese lasagna,316,269.7,260.0,2.2,0.4,3.1,442.3,41.6,381.08,Higher Density,Higher Density,Higher Density,Lower Density
+pasta with tomato sauce,176,0.083,0.4,0.065,0.0,0.1,98.3,0.1,45.091,Lower Density,Lower Density,Lower Density,Lower Density
+spinach pasta cooked,37,5.1,16.1,0.2,0.091,0.3,10.5,0.0,14.201,Lower Density,Lower Density,Lower Density,Lower Density
+vegetable chicken soup,166,26.5,106.0,2.2,0.2,1.5,368.7,5.5,72.737,Lower Density,Lower Density,Higher Density,Lower Density
+bean ham soup,198,93.1,31.9,1.3,0.068,2.5,387.1,2.7,154.4,Higher Density,Lower Density,Higher Density,Lower Density
+cream of chicken soup,227,35.3,78.1,0.7,0.1,2.7,123.5,0.3,76.9,Lower Density,Lower Density,Lower Density,Lower Density
+tomato soup canned,139,173.9,156.2,0.9,0.3,1.4,461.2,15.9,224.932,Higher Density,Lower Density,Higher Density,Lower Density
+egg drop soup,65,16.9,36.2,0.2,0.079,0.6,53.0,15.7,48.808,Lower Density,Lower Density,Lower Density,Lower Density
+scotch broth,197,35.8,134.1,3.9,0.1,2.0,387.4,2.1,84.4,Lower Density,Higher Density,Higher Density,Lower Density
+cream of onion soup,268,82.4,91.5,0.4,0.2,1.5,298.9,3.1,139.473,Lower Density,Lower Density,Lower Density,Lower Density
+chicken broth dry,10,9.1,9.2,0.079,0.018,0.059,18.0,0.07,11.198,Lower Density,Lower Density,Lower Density,Lower Density
+vegetable soup with beef broth,162,34.4,78.7,1.6,0.04,1.9,386.2,4.7,80.5,Lower Density,Lower Density,Higher Density,Lower Density
+chili with beans canned,287,120.3,394.2,5.1,0.3,8.8,934.4,4.4,204.0,Higher Density,Higher Density,Higher Density,Lower Density
+beef noodle soup,168,30.0,92.5,3.1,0.1,2.2,197.5,0.8,68.232,Lower Density,Higher Density,Lower Density,Lower Density
+consomme dry,17,12.5,14.9,0.082,0.2,0.2,57.3,0.2,17.2,Lower Density,Lower Density,Lower Density,Lower Density
+chicken mushroom soup,126,29.0,27.7,1.0,0.1,0.9,158.8,0.0,57.171,Lower Density,Lower Density,Lower Density,Lower Density
+beef vegetable soup,120,45.0,120.0,1.4,0.086,1.3,435.0,9.0,84.9,Lower Density,Lower Density,Lower Density,Lower Density
+black bean soup,234,90.0,192.8,2.8,0.1,3.9,642.5,0.5,167.3,Higher Density,Lower Density,Higher Density,Lower Density
+split pea soup with ham bacon,189,0.0,0.0,0.0,0.0,2.1,0.0,0.0,49.5,Lower Density,Lower Density,Lower Density,Lower Density
+cream of mushroom soup,199,30.2,60.5,0.3,0.079,0.5,161.3,0.0,66.404,Lower Density,Lower Density,Lower Density,Lower Density
+green pea soup,320,53.8,243.2,3.3,0.1,3.8,371.2,3.3,145.005,Higher Density,Higher Density,Higher Density,Lower Density
+chicken broth soup,78,15.1,151.2,0.5,0.1,1.0,428.4,0.0,31.7,Lower Density,Lower Density,Lower Density,Lower Density
+chicken mushroom chowder soup,431,0.0,0.0,0.0,0.0,2.6,0.0,10.8,99.1,Lower Density,Lower Density,Lower Density,Lower Density
+chicken dumplings soup,235,35.8,149.0,0.9,0.2,1.5,283.1,0.0,80.269,Lower Density,Lower Density,Lower Density,Lower Density
+chicken vegetable soup,148,33.9,79.9,0.7,0.1,1.7,304.9,1.9,68.983,Lower Density,Lower Density,Lower Density,Lower Density
+turkey vegetable soup,72,16.9,41.0,0.6,0.097,0.8,175.9,0.0,33.0,Lower Density,Lower Density,Lower Density,Lower Density
+wonton soup,71,11.2,40.1,0.3,0.043,0.5,71.4,1.6,30.692,Lower Density,Lower Density,Lower Density,Lower Density
+beef stock,31,19.2,74.4,0.4,0.2,0.6,444.0,0.0,27.6,Lower Density,Lower Density,Lower Density,Lower Density
+mushroom barley soup,186,30.5,152.5,1.2,0.2,1.2,231.8,0.0,71.1,Lower Density,Lower Density,Lower Density,Lower Density
+gazpacho soup,70,36.9,55.4,0.4,0.091,1.5,339.5,10.7,67.5,Lower Density,Lower Density,Lower Density,Lower Density
+beef mushroom soup,186,12.2,88.5,3.4,0.2,2.1,384.3,0.0,52.1,Lower Density,Higher Density,Higher Density,Lower Density
+chicken rice soup,127,33.6,72.0,1.0,0.002,1.9,108.0,3.8,68.818,Lower Density,Lower Density,Lower Density,Lower Density
+pepperpot soup,100,26.7,41.3,1.2,0.027,0.9,148.2,1.2,49.1,Lower Density,Lower Density,Lower Density,Lower Density
+vegetable soup,149,42.8,70.6,1.0,0.049,2.2,430.9,3.0,82.2,Lower Density,Lower Density,Higher Density,Lower Density
+chili beef soup,308,0.072,2.1,0.001,0.067,0.8,297.2,0.3,77.607,Lower Density,Lower Density,Lower Density,Lower Density
+chicken soup,174,24.5,110.3,1.0,0.2,1.7,171.5,1.2,64.716,Lower Density,Lower Density,Lower Density,Lower Density
+bean with frankfurters soup,188,87.5,165.0,1.2,0.018,2.4,477.5,1.0,129.9,Lower Density,Lower Density,Higher Density,Lower Density
+pea soup,161,31.1,121.7,1.7,0.074,1.9,183.9,1.6,76.26,Lower Density,Lower Density,Lower Density,Lower Density
+turkey soup,135,49.6,103.8,2.1,0.1,1.9,361.1,6.4,86.6,Lower Density,Lower Density,Higher Density,Lower Density
+stockpot soup,201,43.9,108.4,2.3,0.1,1.8,477.3,4.1,90.5,Lower Density,Lower Density,Higher Density,Lower Density
+hot sour soup,91,44.3,74.6,0.5,0.03,1.5,128.2,0.0,65.954,Lower Density,Lower Density,Lower Density,Lower Density
+cheese soup,203,89.3,81.8,0.4,0.3,0.4,91.8,0.0,135.1,Lower Density,Lower Density,Lower Density,Lower Density
+cream of potato soup,186,42.8,103.3,0.4,0.096,0.9,415.8,0.5,88.202,Lower Density,Lower Density,Lower Density,Lower Density
+bean with bacon soup,106,55.7,90.1,0.7,0.3,1.3,326.0,1.1,91.1,Lower Density,Lower Density,Higher Density,Lower Density
+fish stock,40,7.0,130.5,0.1,0.2,0.019,335.5,0.2,14.488,Lower Density,Lower Density,Lower Density,Lower Density
+split pea soup with ham,381,43.2,429.3,2.7,0.2,4.6,801.9,3.0,141.2,Lower Density,Higher Density,Higher Density,Lower Density
+beef broth soup,17,14.4,31.2,0.0,0.055,0.4,129.6,0.0,18.049,Lower Density,Lower Density,Lower Density,Lower Density
+lentil soup with ham,139,42.2,183.5,0.7,0.1,2.7,357.1,4.2,81.4,Lower Density,Lower Density,Higher Density,Lower Density
+tomato soup,98,19.2,45.9,0.3,0.076,0.9,831.8,19.1,66.2,Lower Density,Lower Density,Higher Density,Lower Density
+fish broth,39,73.2,73.2,0.2,0.089,0.5,209.8,0.0,81.193,Lower Density,Lower Density,Lower Density,Lower Density
+chili without beans canned,283,72.0,184.8,2.7,0.3,4.8,444.0,4.3,130.8,Lower Density,Lower Density,Higher Density,Lower Density
+minestrone soup,167,68.9,113.2,1.5,0.008,1.8,627.3,2.2,111.1,Lower Density,Lower Density,Higher Density,Lower Density
+clam chowder soup,154,47.9,83.2,1.9,0.086,3.3,378.0,8.1,95.69,Lower Density,Lower Density,Higher Density,Lower Density
+tomato vegetable soup,54,19.6,34.3,0.2,0.091,0.6,164.2,2.9,36.4,Lower Density,Lower Density,Lower Density,Lower Density
+cream of rice coup,127,7.3,41.5,0.4,0.0,0.5,48.8,0.0,38.5,Lower Density,Lower Density,Lower Density,Lower Density
+cream of celery soup,181,80.6,75.6,0.3,0.049,1.3,247.0,0.5,116.189,Lower Density,Lower Density,Lower Density,Lower Density
+chicken gravy,188,47.6,69.0,1.9,0.1,1.1,259.4,0.0,80.872,Lower Density,Lower Density,Lower Density,Lower Density
+tomato rice soup,240,46.4,67.1,1.0,0.1,1.6,663.1,29.7,134.933,Lower Density,Lower Density,Higher Density,Lower Density
+vegetable beef soup,128,0.0,0.0,0.0,0.0,0.0,0.0,0.0,34.1,Lower Density,Lower Density,Lower Density,Lower Density
+tomato beef noodle soup,281,35.1,113.0,1.5,0.2,2.2,441.8,0.0,100.1,Lower Density,Lower Density,Higher Density,Lower Density
+oyster stew soup,118,44.3,95.9,20.7,0.077,2.0,98.4,6.4,72.8,Lower Density,Higher Density,Lower Density,Lower Density
+ramen noodle soup dry,371,24.7,101.2,0.7,0.2,3.4,152.2,0.3,106.5,Lower Density,Lower Density,Lower Density,Lower Density
+chicken noodle soup,145,0.0,0.3,0.095,0.001,0.4,115.1,0.1,33.513,Lower Density,Lower Density,Lower Density,Lower Density
+chicken bouillon dry,11,7.5,6.6,0.083,0.008,0.061,12.4,0.048,9.502,Lower Density,Lower Density,Lower Density,Lower Density
+cream of asparagus soup,174,58.0,78.1,1.8,0.2,1.6,347.8,5.5,100.43,Lower Density,Lower Density,Higher Density,Lower Density
+turkey noodle soup,139,22.7,95.8,1.2,0.1,1.9,151.2,0.3,55.582,Lower Density,Lower Density,Lower Density,Lower Density
+cream of shrimp soup,181,35.3,65.5,1.5,0.029,1.1,118.4,0.0,69.41,Lower Density,Lower Density,Lower Density,Lower Density
+bean with pork soup,335,156.0,254.8,2.0,0.03,4.0,975.0,3.1,249.324,Higher Density,Higher Density,Higher Density,Lower Density
+chicken broth,12,14.1,30.6,0.2,0.03,0.5,188.0,16.5,33.6,Lower Density,Lower Density,Lower Density,Lower Density
+beef broth powder,8,2.2,11.5,0.0,0.075,0.03,16.1,0.0,3.739,Lower Density,Lower Density,Lower Density,Lower Density
+split pea soup,180,43.0,136.6,1.0,0.079,1.9,463.0,0.0,91.6,Lower Density,Lower Density,Lower Density,Lower Density
+escarole soup,61,71.9,177.0,5.0,0.1,1.7,591.7,10.0,95.0,Lower Density,Higher Density,Higher Density,Lower Density
+chicken stock,86,7.2,64.8,0.3,0.2,0.5,252.0,0.5,25.696,Lower Density,Lower Density,Lower Density,Lower Density
+tomato bisque soup,248,80.0,121.3,1.2,0.1,1.7,838.5,11.9,152.913,Higher Density,Lower Density,Lower Density,Lower Density
+shark fin soup,99,21.6,45.4,1.8,0.086,2.0,114.5,0.2,43.2,Lower Density,Lower Density,Lower Density,Lower Density
+onion soup,113,54.1,22.1,1.2,0.016,1.4,137.8,2.5,87.173,Lower Density,Lower Density,Lower Density,Lower Density
+chicken gumbo soup,113,47.9,50.4,0.8,0.8,1.8,151.2,10.1,88.8,Lower Density,Higher Density,Lower Density,Lower Density
+crab soup,95,83.0,153.7,1.9,0.1,1.9,434.3,9.3,120.3,Lower Density,Lower Density,Higher Density,Lower Density
+tripe soup,148,44.0,84.0,2.1,0.011,1.4,162.0,0.0,75.9,Lower Density,Lower Density,Lower Density,Lower Density
+little india little lunch,164,0.0,0.0,0.0,0.0,0.0,0.0,0.0,12.6,Lower Density,Lower Density,Lower Density,Lower Density
+original chicken sandwich chick fil a,125,0.0,0.0,0.0,0.0,0.0,0.0,0.0,5.1,Lower Density,Lower Density,Lower Density,Lower Density
+sausage mcmuffin mcdonalds,383,257.6,187.5,1.5,0.3,2.3,216.2,0.0,328.5,Higher Density,Higher Density,Higher Density,Lower Density
+sausage mcgriddles mcdonalds,421,85.1,426.6,1.0,0.2,1.9,195.8,0.0,166.0,Higher Density,Higher Density,Lower Density,Lower Density
+crispy chicken drumstick kentucky fried chicken,70,6.6,91.8,1.0,0.1,0.4,111.9,0.0,20.632,Lower Density,Lower Density,Lower Density,Lower Density
+chicken crispy drumsticks kentucky fried chicken,156,14.3,112.9,1.0,0.1,0.5,135.1,0.0,41.248,Lower Density,Lower Density,Lower Density,Lower Density
+biscuit kentucky fried chicken,185,31.2,304.7,0.3,0.1,1.5,59.8,0.0,68.5,Lower Density,Higher Density,Lower Density,Lower Density
+english muffin mcdonalds,97,0.08,73.0,0.0,2.7,13.1,0.0,0.0,24.548,Lower Density,Higher Density,Higher Density,Lower Density
+french fries mcdonalds,378,0.003,0.3,0.07,0.0,0.1,148.6,0.4,77.129,Lower Density,Lower Density,Lower Density,Lower Density
+hotdog,383,37.2,153.5,3.1,0.4,3.7,226.3,0.2,109.0,Lower Density,Higher Density,Higher Density,Lower Density
+french fries burger king,207,0.083,0.2,0.0,0.0,0.005,88.1,0.2,42.635,Lower Density,Lower Density,Lower Density,Lower Density
+original taco with beef cheese lettuce taco bell,158,61.4,122.8,1.2,0.065,0.8,144.2,0.3,93.8,Lower Density,Lower Density,Lower Density,Lower Density
+hotdog with chili,296,19.4,191.5,0.8,0.4,3.3,166.4,2.7,83.6,Lower Density,Lower Density,Higher Density,Lower Density
+chicken crispy wings kentucky fried chicken,148,15.4,84.5,0.5,0.033,0.3,98.1,0.0,40.161,Lower Density,Lower Density,Lower Density,Lower Density
+egg white delight mcdonalds,250,0.0,0.0,0.0,0.0,0.0,0.0,0.0,16.0,Lower Density,Lower Density,Lower Density,Lower Density
+french toast sticks burger king,73,11.1,18.3,0.1,0.039,0.4,23.3,0.0,25.5,Lower Density,Lower Density,Lower Density,Lower Density
+mcchicken mcdonalds,358,0.0,0.5,0.0,0.034,0.1,182.1,0.0,69.5,Lower Density,Lower Density,Lower Density,Lower Density
+nachos supreme taco bell,480,142.4,384.2,2.7,0.3,4.2,471.9,0.0,241.0,Higher Density,Higher Density,Higher Density,Lower Density
+crispy chicken wing kentucky fried chicken,104,13.2,99.4,0.8,0.032,0.4,116.6,0.0,32.851,Lower Density,Lower Density,Lower Density,Lower Density
+chicken strips burger king,105,0.046,0.036,0.07,0.065,0.005,104.8,0.1,20.168,Lower Density,Lower Density,Lower Density,Lower Density
+crispy chicken breast kentucky fried chicken,214,28.0,354.2,1.2,0.2,0.7,432.6,0.0,74.065,Lower Density,Higher Density,Lower Density,Lower Density
+sausage biscuit mcdonalds,440,64.4,377.9,1.0,0.3,2.4,207.1,0.0,141.05,Lower Density,Higher Density,Higher Density,Lower Density
+sausage burrito mcdonalds,339,203.4,247.5,1.3,0.3,1.8,154.8,0.9,261.627,Higher Density,Higher Density,Higher Density,Lower Density
+onion rings fried,27,7.5,10.3,0.007,0.07,0.038,10.9,0.055,12.551,Lower Density,Lower Density,Lower Density,Lower Density
+onion rings burger king,379,104.7,143.8,0.5,0.063,0.7,152.0,1.3,175.4,Higher Density,Lower Density,Lower Density,Lower Density
+turkey patty fried,79,3.9,75.6,0.4,0.032,0.6,77.0,0.0,17.934,Lower Density,Lower Density,Lower Density,Lower Density
+hotcakes with syrup mcdonalds,601,126.0,391.2,0.6,0.4,2.8,276.3,0.0,259.4,Higher Density,Higher Density,Higher Density,Lower Density
+crispy chicken thigh kentucky fried chicken,163,19.1,202.9,1.7,0.2,0.9,246.6,0.0,49.591,Lower Density,Lower Density,Lower Density,Lower Density
+corn dog,195,0.086,0.029,0.012,0.023,0.1,174.7,0.059,38.257,Lower Density,Lower Density,Lower Density,Lower Density
+chicken box mcdonalds,70,0.0,0.0,0.0,0.0,0.0,0.0,0.0,9.7,Lower Density,Lower Density,Lower Density,Lower Density
+potato wedges kentucky fried chicken,379,34.8,142.0,0.6,0.026,1.4,699.5,0.0,110.6,Lower Density,Lower Density,Lower Density,Lower Density
+scrambled eggs mcdonalds,98,33.7,133.1,0.7,0.3,1.1,70.9,0.0,50.931,Lower Density,Lower Density,Lower Density,Lower Density
+egg mcmuffin mcdonalds,287,0.0,0.3,0.0,0.0,0.1,252.0,0.2,58.5,Lower Density,Lower Density,Lower Density,Lower Density
+nachos taco bell,362,88.1,280.2,1.1,0.1,1.1,180.2,0.0,156.0,Higher Density,Higher Density,Lower Density,Lower Density
+biscuit large mcdonalds,310,68.4,397.8,0.4,0.3,2.5,108.0,0.0,132.022,Lower Density,Higher Density,Higher Density,Lower Density
+crispy chicken strips kentucky fried chicken,129,11.8,140.1,0.3,0.015,0.3,156.5,0.0,35.9,Lower Density,Lower Density,Lower Density,Lower Density
+hotcakes mcdonalds,113,41.7,129.0,0.2,0.1,0.9,85.8,0.0,68.2,Lower Density,Lower Density,Lower Density,Lower Density
+chicken crispy breast kentucky fried chicken,375,37.8,301.0,1.1,0.1,0.8,361.2,0.0,103.428,Lower Density,Higher Density,Lower Density,Lower Density
+hotcakes sausage mcdonalds,776,134.6,451.4,1.3,0.5,3.2,390.7,0.0,292.7,Higher Density,Higher Density,Higher Density,Lower Density
+chicken mcnuggets mcdonalds,48,0.0,0.073,0.0,0.005,0.017,43.5,0.072,8.181,Lower Density,Lower Density,Lower Density,Lower Density
+chips chipotle,151,0.0,0.0,0.0,0.0,0.0,0.0,0.0,9.4,Lower Density,Lower Density,Lower Density,Lower Density
+biscuit mcdonalds,261,57.8,335.9,0.3,0.3,2.1,91.2,0.0,111.687,Lower Density,Higher Density,Higher Density,Lower Density
+rice bowl with chicken,36,3.7,26.6,0.1,0.07,0.008,34.8,0.8,13.178,Lower Density,Lower Density,Lower Density,Lower Density
+spaghetti with meatballs,200,0.036,0.3,0.057,0.083,0.1,114.0,0.1,45.656,Lower Density,Lower Density,Lower Density,Lower Density
+meat ravioli canned,259,34.1,112.7,1.2,0.2,2.8,442.8,0.0,94.963,Lower Density,Lower Density,Higher Density,Lower Density
+cheese ravioli canned,186,79.9,121.0,0.9,0.2,1.8,561.4,0.0,127.3,Lower Density,Lower Density,Lower Density,Lower Density
+premium crispy chicken ranch blt sandwich mcdonalds,586,84.0,0.0,0.0,0.4,3.4,0.0,10.3,219.1,Higher Density,Lower Density,Higher Density,Lower Density
+steak sandwich,459,91.8,297.8,4.5,0.4,5.2,524.3,5.5,198.9,Higher Density,Higher Density,Higher Density,Lower Density
+cheeseburger burger king,380,123.7,190.2,3.2,0.3,3.3,236.7,0.3,201.6,Higher Density,Higher Density,Higher Density,Lower Density
+cheeseburger mcdonalds,313,198.7,166.6,2.3,0.3,2.8,238.0,0.7,266.0,Higher Density,Lower Density,Higher Density,Lower Density
+double cheeseburger,643,0.054,0.3,0.017,0.062,0.2,376.2,0.5,119.347,Lower Density,Lower Density,Lower Density,Lower Density
+double hamburger,942,0.094,0.7,0.026,0.036,0.4,415.1,0.4,169.626,Higher Density,Lower Density,Lower Density,Lower Density
+premium grilled chicken classic sandwich mcdonalds,366,74.0,390.0,1.4,0.4,3.0,456.0,6.4,167.718,Higher Density,Higher Density,Higher Density,Lower Density
+big n tasty with cheese mcdonalds,573,224.8,281.6,5.1,0.7,4.4,491.5,4.4,339.7,Higher Density,Higher Density,Higher Density,Lower Density
+premium grilled chicken club sandwich mcdonalds,493,211.9,0.0,0.0,0.4,3.1,0.0,9.8,328.1,Higher Density,Lower Density,Higher Density,Lower Density
+quarter pounder mcdonalds,417,143.6,212.0,4.6,0.6,4.1,388.2,1.5,233.7,Higher Density,Higher Density,Higher Density,Lower Density
+premium crispy chicken classic sandwich mcdonalds,524,78.2,370.3,1.5,0.4,3.3,522.1,5.8,196.9,Higher Density,Higher Density,Higher Density,Lower Density
+veggie burger,124,95.2,144.2,0.9,0.2,1.7,233.1,3.2,128.9,Lower Density,Lower Density,Lower Density,Lower Density
+quarter pounder with cheese mcdonalds,513,286.6,320.4,5.2,0.7,4.2,435.8,1.6,392.2,Higher Density,Higher Density,Higher Density,Lower Density
+beef sandwich steak raw,173,6.7,74.5,2.0,0.065,1.0,130.5,0.0,32.0,Lower Density,Lower Density,Lower Density,Lower Density
+cheeseburger,292,0.04,0.3,0.021,0.091,0.1,154.1,1.1,60.289,Lower Density,Lower Density,Lower Density,Lower Density
+premium grilled chicken ranch blt sandwich mcdonalds,412,76.8,0.0,0.0,0.4,3.0,0.0,9.9,181.4,Higher Density,Lower Density,Higher Density,Lower Density
+double whopper with cheese burger king,1061,311.2,510.7,14.0,0.8,21.1,754.1,0.8,519.2,Higher Density,Higher Density,Higher Density,Lower Density
+big mac mcdonalds,563,254.0,267.2,4.2,0.5,4.4,396.4,0.9,365.5,Higher Density,Higher Density,Higher Density,Lower Density
+sandwich with cold cuts,833,0.023,0.9,0.065,0.051,0.5,437.9,0.8,166.871,Higher Density,Lower Density,Lower Density,Lower Density
+filet o fish mcdonalds,378,160.8,183.6,0.8,0.2,2.1,294.8,0.4,235.3,Higher Density,Lower Density,Higher Density,Lower Density
+hand breaded chicken tenders carls jr,57,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.1,Lower Density,Lower Density,Lower Density,Lower Density
+grilled chicken sandwich wendys,370,0.0,0.0,0.0,0.0,0.0,0.0,0.0,8.0,Lower Density,Lower Density,Lower Density,Lower Density
+sandwich with roast beef,410,41.0,192.2,4.4,0.4,2.8,330.5,5.6,135.393,Lower Density,Higher Density,Higher Density,Lower Density
+hamburger burger king,258,0.049,0.3,0.055,0.0,0.1,124.7,0.056,54.28,Lower Density,Lower Density,Lower Density,Lower Density
+big n tasty mcdonalds,524,150.8,227.4,4.8,0.6,4.4,464.0,4.4,257.7,Higher Density,Higher Density,Higher Density,Lower Density
+roast beef sandwich,364,0.039,0.1,0.055,0.012,0.1,298.0,0.3,73.951,Lower Density,Lower Density,Lower Density,Lower Density
+roast beef sandwich with cheese,473,183.0,401.3,5.4,0.5,5.1,345.0,0.0,283.72,Higher Density,Higher Density,Higher Density,Lower Density
+hamburger,255,0.068,0.2,0.017,0.092,0.027,106.7,0.1,53.859,Lower Density,Lower Density,Lower Density,Lower Density
+premium fish sandwich burger king,572,81.4,255.2,1.1,0.4,3.3,453.2,0.4,195.8,Higher Density,Higher Density,Higher Density,Lower Density
+whopper burger king,790,259.1,357.1,5.1,0.6,6.3,534.0,0.6,405.8,Higher Density,Higher Density,Higher Density,Lower Density
+sandwich with tuna salad,584,74.2,220.2,1.9,0.3,2.6,335.4,3.6,193.569,Higher Density,Higher Density,Higher Density,Lower Density
+original chicken sandwich burger king,569,91.5,254.7,1.2,0.3,3.6,390.0,0.4,205.9,Higher Density,Higher Density,Higher Density,Lower Density
+double whopper burger king,942,130.9,415.1,11.2,0.7,10.5,718.1,0.7,309.4,Higher Density,Higher Density,Higher Density,Lower Density
+premium crispy chicken club sandwich mcdonalds,635,233.7,0.0,0.0,0.4,3.4,0.0,9.7,376.2,Higher Density,Lower Density,Higher Density,Lower Density
+hamburger mcdonalds,251,0.0,0.3,0.066,0.008,0.049,101.7,0.0,52.357,Lower Density,Lower Density,Lower Density,Lower Density
+pepperoni pizza dominos,308,159.3,215.8,1.5,0.2,2.6,206.8,0.9,226.5,Higher Density,Higher Density,Higher Density,Lower Density
+sausage pizza,325,0.078,0.4,0.003,0.055,0.1,223.9,0.099,66.337,Lower Density,Lower Density,Lower Density,Lower Density
+pepperoni pizza,313,0.05,0.4,0.022,0.001,0.1,219.8,0.093,64.836,Lower Density,Lower Density,Lower Density,Lower Density
+pepperoni pizza pizza hut,269,148.8,209.3,1.6,0.3,2.1,198.7,0.0,206.086,Higher Density,Lower Density,Higher Density,Lower Density
+cheese pizza pizza hut,260,200.6,239.0,1.6,0.2,1.9,166.1,0.0,256.272,Higher Density,Higher Density,Higher Density,Lower Density
+cheese pizza,285,0.082,0.4,0.031,0.023,0.1,231.1,0.066,61.304,Lower Density,Lower Density,Lower Density,Lower Density
+cheese pizza dominos,278,180.4,220.3,1.3,0.2,2.5,173.9,1.0,243.663,Higher Density,Higher Density,Higher Density,Lower Density
+meat vegetable pizza,332,163.2,248.9,1.7,0.4,2.5,250.2,0.1,233.148,Higher Density,Higher Density,Higher Density,Lower Density
+sucker raw,146,111.3,333.9,1.2,0.1,2.1,604.2,0.0,143.779,Lower Density,Higher Density,Higher Density,Lower Density
+northern pike raw,348,225.7,871.2,2.7,0.2,2.2,1025.6,15.0,321.946,Higher Density,Higher Density,Higher Density,Lower Density
+haddock cooked,135,21.0,417.0,0.6,0.1,0.3,526.5,0.0,52.159,Lower Density,Higher Density,Lower Density,Lower Density
+burbot cooked,104,57.6,230.4,0.9,0.2,1.0,466.2,0.0,81.891,Lower Density,Higher Density,Lower Density,Lower Density
+pollock cooked,356,232.5,854.7,1.8,0.7,1.8,1377.1,0.0,313.428,Higher Density,Higher Density,Higher Density,Lower Density
+rainbow smelt raw,27,17.0,65.1,0.5,0.024,0.3,82.1,0.0,23.004,Lower Density,Lower Density,Lower Density,Lower Density
+whitefish cooked,265,50.8,532.8,2.0,0.2,0.7,625.2,0.0,100.864,Lower Density,Higher Density,Higher Density,Lower Density
+walleye pike raw,148,174.9,333.9,1.0,0.3,2.1,618.5,0.0,209.316,Higher Density,Higher Density,Higher Density,Lower Density
+carp cooked,275,88.4,902.7,3.2,0.1,2.7,725.9,2.7,144.989,Lower Density,Higher Density,Higher Density,Lower Density
+wolffish cooked,293,19.0,609.3,2.4,0.2,0.3,916.3,0.0,80.3,Lower Density,Higher Density,Higher Density,Lower Density
+snapper cooked,218,68.0,341.7,0.7,0.065,0.4,887.4,2.7,118.742,Lower Density,Higher Density,Lower Density,Lower Density
+roe cooked,58,7.9,145.7,0.4,0.3,0.2,80.1,4.6,23.609,Lower Density,Lower Density,Lower Density,Lower Density
+anchovy raw,37,41.6,49.2,0.5,0.009,0.9,108.4,0.0,49.714,Lower Density,Lower Density,Lower Density,Lower Density
+herring raw,291,104.9,434.2,1.8,0.4,2.0,601.7,1.3,157.898,Higher Density,Higher Density,Higher Density,Lower Density
+cod raw,189,37.0,468.9,1.0,0.2,0.9,954.0,2.3,82.88,Lower Density,Higher Density,Lower Density,Lower Density
+tilapia raw,111,11.6,197.2,0.4,0.036,0.6,350.3,0.0,37.5,Lower Density,Lower Density,Lower Density,Lower Density
+whiting cooked,84,44.6,205.2,0.4,0.05,0.3,312.5,0.0,63.037,Lower Density,Lower Density,Lower Density,Lower Density
+skipjack tuna cooked,407,114.0,877.8,3.2,0.4,4.9,1607.8,3.1,212.936,Higher Density,Higher Density,Higher Density,Lower Density
+salmon cooked,733,53.4,897.1,1.5,0.5,1.2,1367.0,13.2,190.7,Higher Density,Higher Density,Higher Density,Lower Density
+chum salmon cooked,474,43.1,1118.0,1.8,0.7,2.2,1694.0,0.0,139.8,Lower Density,Higher Density,Higher Density,Lower Density
+american shad cooked,363,86.4,502.6,0.7,0.4,1.8,708.5,0.0,144.967,Lower Density,Higher Density,Higher Density,Lower Density
+shark cooked,65,14.2,54.9,0.1,0.013,0.3,43.9,0.0,25.548,Lower Density,Lower Density,Lower Density,Lower Density
+trout cooked,118,34.1,194.7,0.5,0.3,1.2,287.1,0.3,57.496,Lower Density,Lower Density,Lower Density,Lower Density
+swordfish raw,196,6.8,346.8,0.9,0.071,0.5,568.5,0.0,43.072,Lower Density,Higher Density,Lower Density,Lower Density
+rainbow trout cooked,119,0.003,0.043,0.059,0.011,0.093,191.7,0.3,22.557,Lower Density,Lower Density,Lower Density,Lower Density
+fish sandwich with cheese,374,160.8,183.6,0.8,0.3,2.1,294.8,2.0,235.0,Higher Density,Lower Density,Higher Density,Lower Density
+jellyfish dried,21,1.2,11.6,0.2,0.05,1.3,1.7,0.0,6.517,Lower Density,Lower Density,Lower Density,Lower Density
+mullet raw,139,48.8,263.0,0.6,0.07,1.2,424.8,1.4,78.949,Lower Density,Higher Density,Lower Density,Lower Density
+halibut cooked,353,0.0,0.071,0.2,0.043,0.095,912.7,2.0,78.934,Lower Density,Lower Density,Lower Density,Lower Density
+lingcod raw,213,35.0,502.5,1.1,0.3,0.8,1092.5,0.0,82.778,Lower Density,Higher Density,Higher Density,Lower Density
+orange roughy cooked,30,3.1,28.9,0.095,0.009,0.3,51.2,0.0,10.146,Lower Density,Lower Density,Lower Density,Lower Density
+cisco raw,77,9.5,120.1,0.3,0.024,0.3,279.7,0.0,26.367,Lower Density,Lower Density,Lower Density,Lower Density
+florida pompano cooked,186,37.8,300.1,0.6,0.1,0.6,559.7,0.0,69.911,Lower Density,Higher Density,Lower Density,Lower Density
+snapper raw,218,69.8,431.6,0.8,0.049,0.4,909.1,3.5,121.32,Lower Density,Higher Density,Lower Density,Lower Density
+fish sandwich,565,0.0,0.6,0.1,0.0,0.2,255.2,0.2,109.3,Lower Density,Lower Density,Lower Density,Lower Density
+haddock raw,143,21.2,438.1,0.6,0.1,0.3,552.0,0.0,53.952,Lower Density,Higher Density,Lower Density,Lower Density
+ocean perch raw,51,17.9,158.7,0.2,0.06,0.1,119.7,0.0,28.835,Lower Density,Lower Density,Lower Density,Lower Density
+cuttlefish cooked,45,50.9,164.1,1.0,0.5,3.1,180.3,2.4,66.521,Lower Density,Higher Density,Higher Density,Lower Density
+cod cooked,189,25.2,248.4,1.0,0.1,0.9,439.2,1.8,70.534,Lower Density,Higher Density,Lower Density,Lower Density
+seatrout raw,248,40.5,595.0,1.1,0.4,0.6,811.6,0.0,89.528,Lower Density,Higher Density,Higher Density,Lower Density
+flounder raw,114,34.2,410.8,0.5,0.091,0.3,260.8,0.0,57.837,Lower Density,Higher Density,Lower Density,Lower Density
+spot cooked,79,9.0,119.0,0.3,0.1,0.2,318.0,0.0,24.239,Lower Density,Lower Density,Lower Density,Lower Density
+walleye pike cooked,148,174.8,333.6,1.0,0.2,2.1,618.8,0.0,209.213,Higher Density,Higher Density,Higher Density,Lower Density
+perch raw,55,48.0,120.0,0.7,0.001,0.5,161.4,1.0,61.715,Lower Density,Lower Density,Lower Density,Lower Density
+pumpkin seed sunfish raw,43,38.4,86.4,0.7,0.064,0.6,168.0,0.5,49.154,Lower Density,Lower Density,Lower Density,Lower Density
+salt mackerel,415,89.8,345.4,1.5,0.3,1.9,707.2,0.0,151.025,Higher Density,Higher Density,Higher Density,Lower Density
+mackerel cooked,231,13.2,244.6,0.8,0.4,1.4,352.9,0.4,51.733,Lower Density,Higher Density,Higher Density,Lower Density
+tilapia cooked,111,12.2,177.5,0.4,0.072,0.6,330.6,0.0,37.9,Lower Density,Lower Density,Lower Density,Lower Density
+drum raw,236,118.8,356.4,1.3,0.3,1.8,544.5,2.0,167.2,Higher Density,Higher Density,Higher Density,Lower Density
+atlantic croaker fried,192,27.8,188.8,0.5,0.1,0.7,295.8,0.0,62.209,Lower Density,Lower Density,Lower Density,Lower Density
+pumpkin seed sunfish cooked,42,38.1,85.5,0.7,0.028,0.6,166.1,0.4,48.674,Lower Density,Lower Density,Lower Density,Lower Density
+wolffish raw,294,18.4,612.0,2.4,0.2,0.3,918.0,0.0,79.9,Lower Density,Higher Density,Higher Density,Lower Density
+bluefin tuna cooked,276,15.0,489.0,1.2,0.5,2.0,484.5,0.0,72.4,Lower Density,Higher Density,Higher Density,Lower Density
+scup cooked,68,25.5,118.5,0.3,0.044,0.3,184.0,0.0,39.718,Lower Density,Lower Density,Lower Density,Lower Density
+herring cooked,290,105.8,433.3,1.8,0.4,2.0,599.2,1.0,158.304,Higher Density,Higher Density,Higher Density,Lower Density
+bluefish raw,186,10.5,340.5,1.2,0.1,0.7,558.0,0.0,47.9,Lower Density,Higher Density,Lower Density,Lower Density
+sheepshead cooked,234,68.8,651.0,1.2,0.089,1.2,952.3,0.0,121.48,Lower Density,Higher Density,Lower Density,Lower Density
+bass cooked,91,63.9,158.7,0.5,0.009,1.2,282.7,1.3,84.379,Lower Density,Lower Density,Lower Density,Lower Density
+pout cooked,279,35.6,701.4,3.6,0.2,1.0,1405.6,0.0,98.207,Lower Density,Higher Density,Higher Density,Lower Density
+chinook salmon raw,709,103.0,1144.4,1.7,0.4,1.0,1560.2,15.8,240.5,Higher Density,Higher Density,Higher Density,Lower Density
+rockfish raw,172,26.7,391.6,0.7,0.4,0.6,737.3,0.0,65.002,Lower Density,Higher Density,Higher Density,Lower Density
+tilefish raw,371,100.4,721.8,1.4,0.6,1.0,1671.4,0.0,177.901,Higher Density,Higher Density,Higher Density,Lower Density
+scup raw,174,66.4,307.1,0.8,0.2,0.9,476.4,0.0,103.111,Lower Density,Higher Density,Lower Density,Lower Density
+sablefish cooked,755,135.9,649.3,1.2,0.3,5.0,1386.2,0.0,252.4,Higher Density,Higher Density,Higher Density,Lower Density
+tuna salad,383,34.9,364.9,1.1,0.1,2.1,364.9,4.5,112.727,Lower Density,Higher Density,Higher Density,Lower Density
+coho salmon cooked,255,17.2,474.8,0.7,0.2,0.6,657.8,2.1,66.478,Lower Density,Higher Density,Lower Density,Lower Density
+roe raw,20,3.1,56.3,0.1,0.1,0.085,30.9,2.2,9.553,Lower Density,Lower Density,Lower Density,Lower Density
+sea bass raw,125,12.9,250.3,0.5,0.2,0.4,330.2,0.0,39.739,Lower Density,Higher Density,Lower Density,Lower Density
+pink salmon cooked,349,0.066,0.003,0.089,0.012,0.2,713.6,1.6,69.873,Lower Density,Lower Density,Lower Density,Lower Density
+sockeye salmon cooked,493,0.089,0.096,0.1,0.04,0.2,945.5,2.6,102.315,Lower Density,Lower Density,Lower Density,Lower Density
+whitefish raw,265,51.5,534.6,2.0,0.2,0.7,627.7,0.0,101.603,Lower Density,Higher Density,Higher Density,Lower Density
+greenland halibut cooked,760,12.7,667.8,1.6,0.3,2.7,1093.9,0.0,130.404,Lower Density,Higher Density,Higher Density,Lower Density
+northern pike cooked,350,226.3,874.2,2.7,0.2,2.2,1026.1,11.8,319.506,Higher Density,Higher Density,Higher Density,Lower Density
+salmon raw,824,35.6,950.4,1.4,0.6,1.3,1437.5,15.4,186.3,Higher Density,Higher Density,Higher Density,Lower Density
+turbot cooked,388,73.1,524.7,0.9,0.3,1.5,969.9,5.4,157.453,Higher Density,Higher Density,Higher Density,Lower Density
+surimi,28,2.5,79.8,0.026,0.078,0.057,31.7,0.0,9.072,Lower Density,Lower Density,Lower Density,Lower Density
+chinook salmon cooked,711,86.2,1142.7,1.7,0.5,2.8,1555.4,12.6,222.5,Higher Density,Higher Density,Higher Density,Lower Density
+mullet cooked,140,28.8,226.9,0.8,0.09,1.3,425.9,1.1,58.866,Lower Density,Higher Density,Lower Density,Lower Density
+chum salmon raw,3,0.3,7.9,0.062,0.06,0.038,12.0,0.0,1.025,Lower Density,Lower Density,Lower Density,Lower Density
+butterfish raw,47,7.0,76.8,0.2,0.077,0.2,120.0,0.0,15.332,Lower Density,Lower Density,Lower Density,Lower Density
+sea bass cooked,125,13.1,250.5,0.5,0.2,0.4,331.3,0.0,40.067,Lower Density,Higher Density,Lower Density,Lower Density
+greenland halibut raw,759,12.2,669.1,1.6,0.3,2.7,1093.4,0.0,130.06,Lower Density,Higher Density,Higher Density,Lower Density
+halibut raw,371,28.6,962.9,1.5,0.1,0.7,1774.8,0.0,110.481,Lower Density,Higher Density,Higher Density,Lower Density
+sturgeon cooked,184,23.1,368.6,0.7,0.1,1.2,495.0,0.0,59.9,Lower Density,Higher Density,Lower Density,Lower Density
+fish fillet fried,211,16.4,155.6,0.4,0.089,1.9,291.2,0.0,58.716,Lower Density,Lower Density,Lower Density,Lower Density
+rainbow trout raw,111,19.8,178.5,0.4,0.091,0.2,297.8,2.3,43.047,Lower Density,Lower Density,Lower Density,Lower Density
+pout raw,278,35.2,704.0,3.6,0.2,1.0,1408.0,0.0,98.078,Lower Density,Higher Density,Higher Density,Lower Density
+rainbow smelt cooked,35,21.8,83.5,0.6,0.083,0.3,105.3,0.0,29.428,Lower Density,Lower Density,Lower Density,Lower Density
+monkfish raw,22,2.3,56.6,0.1,0.081,0.059,113.2,0.3,7.21,Lower Density,Lower Density,Lower Density,Lower Density
+trout raw,117,34.0,193.6,0.5,0.3,1.2,285.2,0.4,57.297,Lower Density,Lower Density,Lower Density,Lower Density
+shark raw,37,9.6,59.4,0.1,0.017,0.2,45.3,0.0,17.064,Lower Density,Lower Density,Lower Density,Lower Density
+burbot raw,104,58.0,232.0,0.9,0.2,1.0,468.6,0.0,82.309,Lower Density,Higher Density,Lower Density,Lower Density
+dolphinfish cooked,173,30.2,291.0,0.9,0.1,2.3,847.5,0.0,71.625,Lower Density,Higher Density,Higher Density,Lower Density
+crayfish cooked,25,14.4,68.2,0.4,0.051,0.3,67.4,0.1,20.222,Lower Density,Lower Density,Lower Density,Lower Density
+dolphinfish raw,173,30.6,291.7,0.9,0.1,2.3,848.6,0.0,72.1,Lower Density,Higher Density,Higher Density,Lower Density
+perch cooked,54,46.9,118.2,0.7,0.088,0.5,158.2,0.8,60.112,Lower Density,Lower Density,Lower Density,Lower Density
+cusk raw,106,12.2,248.9,0.5,0.2,1.0,478.2,0.0,37.228,Lower Density,Higher Density,Lower Density,Lower Density
+bluefin tuna raw,41,2.3,71.9,0.2,0.042,0.3,71.3,0.0,10.8,Lower Density,Lower Density,Lower Density,Lower Density
+milkfish cooked,54,18.4,58.9,0.3,0.058,0.1,105.8,0.0,28.341,Lower Density,Lower Density,Lower Density,Lower Density
+carp raw,277,89.4,904.7,3.2,0.1,2.7,725.9,3.5,146.793,Higher Density,Higher Density,Higher Density,Lower Density
+sturgeon raw,30,3.7,59.7,0.1,0.082,0.2,80.4,0.0,9.612,Lower Density,Lower Density,Lower Density,Lower Density
+orange roughy raw,22,2.5,30.3,0.039,0.005,0.3,47.3,0.0,7.672,Lower Density,Lower Density,Lower Density,Lower Density
+catfish fried,199,38.3,187.9,0.7,0.1,1.2,295.8,0.0,74.4,Lower Density,Lower Density,Lower Density,Lower Density
+cuttlefish raw,22,25.5,109.5,0.5,0.3,1.7,100.2,1.5,33.734,Lower Density,Lower Density,Lower Density,Lower Density
+bass raw,90,63.2,158.0,0.5,0.046,1.2,281.2,1.6,83.837,Lower Density,Lower Density,Lower Density,Lower Density
+flounder cooked,109,0.1,0.077,0.049,0.018,0.099,392.4,0.1,22.622,Lower Density,Lower Density,Lower Density,Lower Density
+milkfish raw,42,14.4,45.8,0.2,0.027,0.057,82.6,0.0,22.203,Lower Density,Lower Density,Lower Density,Lower Density
+eel raw,375,40.8,440.6,3.3,0.002,1.0,554.9,3.7,109.0,Lower Density,Higher Density,Higher Density,Lower Density
+catfish raw,189,12.7,324.4,0.8,0.1,0.4,480.2,0.0,46.7,Lower Density,Higher Density,Lower Density,Lower Density
+fish sticks,78,0.089,0.0,0.072,0.3,0.3,53.5,0.038,14.563,Lower Density,Lower Density,Lower Density,Lower Density
+coho salmon raw,254,19.1,464.3,0.7,0.2,0.5,715.5,1.7,67.308,Lower Density,Higher Density,Lower Density,Lower Density
+monkfish cooked,27,2.8,72.4,0.1,0.045,0.1,145.2,0.3,9.165,Lower Density,Lower Density,Lower Density,Lower Density
+yellowtail cooked,546,84.7,586.9,2.0,0.1,1.8,1571.0,8.5,201.282,Higher Density,Higher Density,Higher Density,Lower Density
+yellowfin tuna cooked,37,1.1,94.2,0.1,0.093,0.3,149.1,0.0,9.861,Lower Density,Lower Density,Lower Density,Lower Density
+ling cooked,168,66.4,383.5,1.5,0.3,1.3,733.9,0.0,105.731,Lower Density,Higher Density,Higher Density,Lower Density
+eel cooked,67,7.4,78.4,0.6,0.066,0.2,98.8,0.5,19.3,Lower Density,Lower Density,Lower Density,Lower Density
+sablefish raw,753,135.1,648.5,1.2,0.3,4.9,1381.9,0.0,251.3,Higher Density,Higher Density,Higher Density,Lower Density
+salmon nuggets,60,2.3,49.8,0.1,0.059,0.4,46.7,0.0,13.6,Lower Density,Lower Density,Lower Density,Lower Density
+yellowtail raw,546,86.0,587.2,1.9,0.1,1.8,1570.8,10.5,204.5,Higher Density,Higher Density,Higher Density,Lower Density
+butterfish cooked,47,7.0,77.0,0.2,0.016,0.2,120.3,0.0,15.35,Lower Density,Lower Density,Lower Density,Lower Density
+caviar,42,44.0,57.0,0.2,0.003,1.9,29.0,0.0,53.325,Lower Density,Lower Density,Lower Density,Lower Density
+pollock raw,355,231.6,853.1,1.8,0.7,1.8,1374.2,0.0,312.275,Higher Density,Higher Density,Higher Density,Lower Density
+catfish cooked,206,0.01,0.011,0.03,0.021,0.098,353.2,0.3,37.141,Lower Density,Lower Density,Lower Density,Lower Density
+whiting raw,83,44.2,204.2,0.8,0.059,0.3,229.1,0.0,62.592,Lower Density,Lower Density,Lower Density,Lower Density
+pink salmon raw,404,22.3,830.0,1.2,0.3,1.2,1163.9,0.0,102.8,Lower Density,Higher Density,Higher Density,Lower Density
+yellowfin tuna raw,31,1.1,78.7,0.1,0.035,0.2,124.8,0.0,8.322,Lower Density,Lower Density,Lower Density,Lower Density
+mackerel raw,230,13.4,243.0,0.7,0.3,1.8,351.7,0.4,52.063,Lower Density,Higher Density,Higher Density,Lower Density
+turbot raw,388,73.4,526.3,0.9,0.3,1.5,971.0,6.9,159.322,Higher Density,Higher Density,Higher Density,Lower Density
+cusk cooked,106,12.4,248.9,0.5,0.2,1.0,477.9,0.0,37.306,Lower Density,Higher Density,Lower Density,Lower Density
+atlantic croaker raw,82,11.9,165.9,0.3,0.038,0.3,272.6,0.0,28.709,Lower Density,Lower Density,Lower Density,Lower Density
+sucker cooked,148,111.6,333.6,1.2,0.1,2.1,603.9,0.0,144.006,Lower Density,Higher Density,Higher Density,Lower Density
+spot raw,79,9.0,119.0,0.3,0.1,0.2,317.4,0.0,24.113,Lower Density,Lower Density,Lower Density,Lower Density
+drum cooked,236,118.6,355.7,1.3,0.3,1.8,543.6,1.5,166.292,Higher Density,Higher Density,Higher Density,Lower Density
+crayfish raw,3,1.0,8.7,0.009,0.024,0.053,10.4,0.078,1.788,Lower Density,Lower Density,Lower Density,Lower Density
+tilefish cooked,441,78.0,708.0,1.6,0.6,0.9,1536.0,0.0,166.521,Higher Density,Higher Density,Higher Density,Lower Density
+bluefish cooked,186,10.5,340.5,1.2,0.1,0.7,558.1,0.0,47.9,Lower Density,Higher Density,Lower Density,Lower Density
+grouper cooked,238,42.4,288.9,1.0,0.035,2.3,959.5,0.0,97.6,Lower Density,Higher Density,Higher Density,Lower Density
+sheepshead raw,257,50.0,744.9,0.9,0.073,1.1,961.5,0.0,104.93,Lower Density,Higher Density,Lower Density,Lower Density
+herring kippered,87,33.6,130.0,0.5,0.1,0.6,178.8,0.4,49.314,Lower Density,Lower Density,Lower Density,Lower Density
+grouper raw,238,69.9,419.6,1.2,0.013,2.3,1251.0,0.0,125.1,Lower Density,Higher Density,Higher Density,Lower Density
+ocean perch cooked,48,0.069,0.075,0.004,0.044,0.073,150.0,0.021,10.368,Lower Density,Lower Density,Lower Density,Lower Density
+ling raw,168,65.6,382.1,1.5,0.4,1.3,731.5,0.0,104.862,Lower Density,Higher Density,Higher Density,Lower Density
+lingcod cooked,329,54.4,779.2,1.8,0.4,1.2,1691.2,0.0,128.139,Lower Density,Higher Density,Higher Density,Lower Density
+florida pompano raw,184,24.6,218.4,0.8,0.1,0.7,426.7,0.0,56.69,Lower Density,Higher Density,Lower Density,Lower Density
+rockfish cooked,162,0.0,0.013,0.1,0.055,0.046,369.5,0.4,35.955,Lower Density,Lower Density,Lower Density,Lower Density
+seatrout cooked,247,40.9,597.1,1.1,0.4,0.7,812.8,0.0,90.142,Lower Density,Higher Density,Higher Density,Lower Density
+sockeye salmon raw,562,39.6,1053.4,1.7,0.5,1.7,1358.3,0.0,148.1,Higher Density,Higher Density,Higher Density,Lower Density
+swordfish cooked,182,0.022,0.041,0.028,0.005,0.045,322.2,0.7,34.203,Lower Density,Lower Density,Lower Density,Lower Density
+american shad raw,362,86.5,500.5,0.7,0.4,1.8,706.6,0.0,144.868,Lower Density,Higher Density,Higher Density,Lower Density
+sardine canned in oil,310,569.2,730.1,2.0,0.3,4.4,591.5,0.0,627.452,Higher Density,Higher Density,Higher Density,Lower Density
+anchovy canned in oil,8,9.3,10.1,0.031,0.071,0.2,21.8,0.0,11.106,Lower Density,Lower Density,Lower Density,Lower Density
+salmon canned,520,918.8,1306.3,3.7,0.6,2.6,1107.0,0.0,1020.882,Higher Density,Higher Density,Higher Density,Lower Density
+sardines in tomato sauce canned,165,213.6,325.7,1.2,0.2,2.0,303.5,0.9,244.978,Higher Density,Higher Density,Higher Density,Lower Density
+sockeye salmon canned,563,781.8,1139.1,2.8,0.7,2.2,1058.2,0.0,888.6,Higher Density,Higher Density,Higher Density,Lower Density
+tuna canned,102,11.2,173.6,0.4,0.079,0.8,189.6,0.0,33.32,Lower Density,Lower Density,Lower Density,Lower Density
+pink salmon canned,530,883.7,1385.1,3.1,0.8,2.6,1413.8,0.0,987.651,Higher Density,Higher Density,Higher Density,Lower Density
+cod canned,328,65.5,811.2,1.8,0.2,1.5,1647.4,3.1,143.814,Lower Density,Higher Density,Higher Density,Lower Density
+eastern oyster canned,110,72.9,225.2,147.3,0.3,10.9,371.0,8.1,113.7,Lower Density,Higher Density,Higher Density,Lower Density
+chum salmon canned,520,918.8,1306.3,3.7,0.6,2.6,1107.0,0.0,1020.805,Higher Density,Higher Density,Higher Density,Lower Density
+tuna canned in oil,331,7.1,475.3,0.8,0.1,1.2,592.7,0.0,69.953,Lower Density,Higher Density,Lower Density,Lower Density
+wild pink salmon oceans,320,0.0,0.0,0.0,0.0,0.0,0.0,0.0,16.0,Lower Density,Lower Density,Lower Density,Lower Density
+shrimp canned,128,185.6,249.6,2.5,0.099,2.7,102.4,5.2,221.3,Higher Density,Higher Density,Higher Density,Lower Density
+alaska king crab raw,144,79.1,376.7,10.2,0.026,1.0,350.9,12.0,124.608,Lower Density,Higher Density,Higher Density,Lower Density
+scallops fried,64,3.1,48.7,0.2,0.1,0.3,49.0,0.0,15.698,Lower Density,Lower Density,Lower Density,Lower Density
+shrimp cooked,7,5.0,16.8,0.008,0.002,0.009,9.4,0.0,6.398,Lower Density,Lower Density,Lower Density,Lower Density
+clams fried,19,5.9,17.7,0.1,0.042,1.3,30.6,0.9,11.464,Lower Density,Lower Density,Lower Density,Lower Density
+alaska king crab cooked,130,79.1,375.2,10.2,0.07,1.0,351.1,10.2,118.35,Lower Density,Higher Density,Higher Density,Lower Density
+scallops cooked,11,0.0,0.004,0.042,0.067,0.057,42.6,0.032,2.732,Lower Density,Lower Density,Lower Density,Lower Density
+squid fried,140,31.2,200.8,1.4,0.4,0.8,223.2,3.4,62.028,Lower Density,Lower Density,Lower Density,Lower Density
+oyster raw,41,4.0,81.0,8.3,0.1,2.6,84.0,4.0,19.054,Lower Density,Higher Density,Lower Density,Lower Density
+abalone,89,26.4,161.5,0.7,0.09,2.7,212.5,1.7,51.092,Lower Density,Lower Density,Lower Density,Lower Density
+queen crab raw,25,7.4,37.6,0.8,0.063,0.7,49.0,2.0,15.607,Lower Density,Lower Density,Lower Density,Lower Density
+whelk cooked,78,32.0,79.8,0.9,0.055,2.8,196.4,1.9,54.806,Lower Density,Lower Density,Lower Density,Lower Density
+oyster cooked,41,4.0,60.8,8.3,0.1,2.3,75.5,3.2,17.971,Lower Density,Higher Density,Lower Density,Lower Density
+eastern oyster cooked,8,5.5,11.3,4.4,0.012,0.8,14.9,0.6,8.598,Lower Density,Higher Density,Lower Density,Lower Density
+blue mussels cooked,344,66.0,570.0,5.3,0.8,13.4,536.0,27.2,178.2,Higher Density,Higher Density,Higher Density,Lower Density
+octopus raw,23,15.0,52.6,0.5,0.064,1.5,99.1,1.4,23.044,Lower Density,Lower Density,Lower Density,Lower Density
+spiny lobster cooked,233,102.7,373.3,11.9,0.016,2.3,339.0,3.4,159.731,Higher Density,Higher Density,Higher Density,Lower Density
+blue mussels raw,129,39.0,295.5,2.4,0.3,5.9,480.0,12.0,83.72,Lower Density,Higher Density,Higher Density,Lower Density
+queen crab cooked,98,28.1,108.8,3.1,0.2,2.4,170.0,6.1,58.197,Lower Density,Higher Density,Lower Density,Lower Density
+dungeness crab cooked,140,74.9,222.3,6.9,0.3,0.5,518.2,4.6,111.171,Lower Density,Higher Density,Higher Density,Lower Density
+dungeness crab raw,140,75.0,296.7,7.0,0.3,0.6,577.0,5.7,112.564,Lower Density,Higher Density,Higher Density,Lower Density
+shrimp fried,52,4.9,31.5,0.069,0.065,0.1,13.9,0.0,14.433,Lower Density,Lower Density,Lower Density,Lower Density
+shrimp raw,4,2.7,12.2,0.078,0.081,0.072,5.7,0.0,3.712,Lower Density,Lower Density,Lower Density,Lower Density
+blue crab cooked,71,0.027,0.087,0.076,0.096,0.7,198.9,0.1,16.719,Lower Density,Lower Density,Lower Density,Lower Density
+shrimp imitation,29,5.4,79.8,0.036,0.085,0.2,25.2,0.0,12.119,Lower Density,Lower Density,Lower Density,Lower Density
+conch baked,165,124.5,275.6,2.2,0.1,1.8,207.0,0.0,163.446,Higher Density,Higher Density,Higher Density,Lower Density
+squid raw,26,9.1,62.5,0.4,0.1,0.2,69.6,1.3,16.386,Lower Density,Lower Density,Lower Density,Lower Density
+scallop raw,10,0.9,50.1,0.1,0.015,0.068,30.8,0.0,3.417,Lower Density,Lower Density,Lower Density,Lower Density
+lobster raw,116,126.0,241.5,5.3,0.086,0.4,300.0,0.0,152.362,Higher Density,Higher Density,Higher Density,Lower Density
+scallop imitation,28,2.3,79.8,0.019,0.017,0.058,29.1,0.0,9.105,Lower Density,Lower Density,Lower Density,Lower Density
+blue crab raw,18,18.7,48.1,0.7,0.021,0.2,69.1,0.6,23.615,Lower Density,Lower Density,Lower Density,Lower Density
+whelk raw,39,16.1,39.9,0.5,0.088,1.4,98.2,1.1,27.678,Lower Density,Lower Density,Lower Density,Lower Density
+spiny lobster raw,234,102.4,497.4,11.9,0.043,2.5,376.2,4.2,160.501,Higher Density,Higher Density,Higher Density,Lower Density
+clams canned,227,104.0,523.2,1.3,0.1,4.3,1004.8,0.0,159.2,Higher Density,Higher Density,Higher Density,Lower Density
+lobster cooked,134,0.0,0.049,0.1,0.099,2.3,277.5,0.2,32.314,Lower Density,Lower Density,Lower Density,Lower Density
+eastern oyster fried,29,9.1,23.2,12.7,0.084,1.0,35.6,0.6,15.5,Lower Density,Higher Density,Lower Density,Lower Density
+clams raw,195,88.5,449.5,1.2,0.001,3.7,104.4,0.0,136.0,Lower Density,Higher Density,Lower Density,Lower Density
+octopus cooked,139,90.1,237.2,2.9,0.079,8.1,535.5,6.8,135.853,Lower Density,Higher Density,Higher Density,Lower Density
+eastern oyster raw,8,6.2,13.0,5.3,0.012,0.8,17.4,0.7,9.448,Lower Density,Higher Density,Lower Density,Lower Density
+oyster fried,61,4.6,32.7,2.6,0.02,0.7,30.4,0.7,17.861,Lower Density,Lower Density,Lower Density,Lower Density
+sturgeon smoked,49,4.8,79.5,0.2,0.078,0.3,107.3,0.0,15.175,Lower Density,Lower Density,Lower Density,Lower Density
+chinook salmon smoked,159,15.0,223.0,0.4,0.1,1.2,238.0,0.0,47.038,Lower Density,Higher Density,Lower Density,Lower Density
+cisco smoked,50,7.4,42.5,0.076,0.0,0.1,82.9,0.0,15.576,Lower Density,Lower Density,Lower Density,Lower Density
+haddock smoked,33,13.9,71.0,0.1,0.094,0.4,117.4,0.0,21.719,Lower Density,Lower Density,Lower Density,Lower Density
+whitefish smoked,147,24.5,179.5,0.7,0.1,0.7,575.3,0.0,58.398,Lower Density,Lower Density,Lower Density,Lower Density
+red salmon sockeye filets smoked,373,62.6,702.0,1.2,0.6,1.1,1036.8,0.0,141.587,Lower Density,Higher Density,Higher Density,Lower Density
