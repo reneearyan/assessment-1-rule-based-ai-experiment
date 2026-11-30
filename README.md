@@ -1,4 +1,4 @@
-# CPU5006-20 Assessment SA1: Rule-Based AI on the Food Nutrition Dataset
+# Assessment SA1: Rule-Based AI on the Food Nutrition Dataset
 
 This repo has my Python code and result CSVs for comparing two rule-based AI classifiers on the Food Nutrition Dataset (`FOOD-DATA-GROUP1.csv`, 551 foods). I used simplified EU Nutrient Reference Values to classify foods into **Higher Density** (`Nutrition Density > 145`) and **Lower Density** (`Nutrition Density <= 145`).
 
